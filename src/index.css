@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  body {
+    @apply bg-[#f0f2f5] text-gray-900; /* Màu mặc định (Sáng) */
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  /* Khi thẻ HTML có class "dark" thì Body đổi màu ngay */
+  .dark body {
+    @apply bg-[#0b1120] text-white; /* Màu nền Tối (Xanh đen) */
+  }
+}
+
+
+

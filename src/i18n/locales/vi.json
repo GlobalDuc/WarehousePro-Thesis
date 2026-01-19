@@ -1,0 +1,755 @@
+{
+    "app": {
+        "title": "Kho Hàng",
+        "group": {
+            "management": "QUẢN LÝ",
+            "partners": "ĐỐI TÁC",
+            "system": "HỆ THỐNG"
+        },
+        "sidebar": {
+            "dashboard": "Tổng quan",
+            "report": "Báo cáo & Phân tích",
+            "warehouse": "Kho & Vị trí",
+            "inventory_report": "Báo Cáo Tồn Kho",
+            "products": "Sản phẩm",
+            "transactions": "Nhập / Xuất",
+            "partners": "Nhà cung cấp",
+            "orders": "Đơn hàng",
+            "debts": "Công nợ",
+            "audit_logs": "Nhật ký",
+            "settings": "Cài đặt"
+        }
+    },
+    "dashboard": {
+        "title": "Tổng Quan Hệ Thống",
+        "stat": {
+            "inventory_value": "Tổng Tài Sản Kho",
+            "inventory_desc": "Giá trị vốn hiện tại",
+            "revenue": "Doanh Thu Tháng",
+            "vs_last_month": "so với tháng trước",
+            "products": "Tổng Sản Phẩm",
+            "products_desc": "Mặt hàng kinh doanh",
+            "low_stock": "Cảnh Báo Hết Hàng",
+            "low_stock_desc": "Cần nhập hàng gấp"
+        },
+        "table": {
+            "value": "Giá trị tồn",
+            "ratio": "Tỷ trọng"
+        },
+        "top_products_title": "Top 5 Sản Phẩm Giá Trị Cao Nhất",
+        "recent_activities": {
+            "title": "Giao dịch mới nhất"
+        }
+    },
+    "login": {
+        "title": "Đăng Nhập",
+        "subtitle": "Hệ thống quản trị kho thông minh",
+        "username": "Tên đăng nhập",
+        "password": "Mật khẩu",
+        "btn_login": "Đăng nhập",
+        "qr_tab": "Quét mã QR",
+        "pass_tab": "Mật khẩu",
+        "scan_text": "Quét mã để đăng nhập nhanh"
+    },
+    "reports": {
+        "title": "Báo cáo & Phân tích",
+        "subtitle": "Theo dõi hiệu suất kinh doanh",
+        "actions": {
+            "export": "Xuất Excel",
+            "filter": "Lọc dữ liệu"
+        },
+        "tabs": {
+            "overview": "Tổng quan",
+            "revenue": "Doanh thu",
+            "inventory": "Tồn kho",
+            "import_export": "Nhập / Xuất"
+        },
+        "table": {
+            "date": "Ngày ghi nhận",
+            "category": "Danh mục",
+            "product": "Tên sản phẩm",
+            "total_sold": "Số lượng bán",
+            "revenue": "Doanh thu",
+            "profit": "Lợi nhuận"
+        },
+        "charts": {
+            "top_selling": "Top 5 Sản Phẩm Bán Chạy",
+            "revenue_trend": "Xu hướng doanh thu",
+            "category_pie": "Tỷ lệ theo danh mục"
+        },
+        "chart": {
+            "cost": "Chi phí nhập",
+            "revenue": "Doanh thu bán"
+        },
+        "detail_title": "Chi tiết hiệu quả kinh doanh"
+    },
+    "ai": {
+        "title": "Dự Báo Nhu Cầu (AI)",
+        "subtitle": "Sử dụng thuật toán Machine Learning để dự đoán nhu cầu nhập hàng tháng tới.",
+        "btn_train": "Huấn Luyện AI",
+        "train_success": "Huấn luyện thành công!",
+        "train_error": "Lỗi huấn luyện: ",
+        "stock": "Tồn kho",
+        "sold_month": "Đã bán tháng này",
+        "forecast_next": "AI Dự báo tháng sau",
+        "suggestion": "Đề xuất từ AI",
+        "advice_import": "Nên nhập hàng",
+        "advice_ok": "Đủ hàng"
+    },
+    "warehouse": {
+        "title": "Quản Lý Kho & Vị Trí",
+        "tabs": {
+            "manual": "Thêm Thủ Công",
+            "auto": "Sinh Hàng Loạt (Auto)"
+        },
+        "alert": {
+            "auto_gen_title": "Tính năng sinh mã tự động",
+            "auto_gen_desc": "Hệ thống sẽ tạo hàng loạt mã theo quy tắc: [Khu]-[Kệ]-[Tầng]."
+        },
+        "label": {
+            "shelf_range": "Dãy Kệ",
+            "level_range": "Số Tầng",
+            "from": "Từ",
+            "to": "Đến",
+            "province": "Tỉnh / Thành phố",
+            "district": "Quận / Huyện",
+            "ward": "Phường / Xã",
+            "street": "Số nhà, Tên đường"
+        },
+        "msg": {
+            "create_success": "Tạo kho thành công",
+            "create_error": "Lỗi tạo kho",
+            "add_location_success": "Thêm vị trí thành công",
+            "add_location_error": "Lỗi thêm vị trí",
+            "generate_error": "Lỗi sinh vị trí"
+        },
+        "tooltip": {
+            "view_qr": "Nhấn để xem QR"
+        },
+        "modal": {
+            "qr_detail": "Chi tiết vị trí"
+        }
+    },
+    "loc_map": {
+        "title_zone": "KHU VỰC",
+        "title_shelf": "KỆ",
+        "hub_title": "TRUNG TÂM ĐIỀU KHIỂN KỆ",
+        "print_note": "Quét mã để quản lý kho",
+        "empty_config": "Chưa có cấu hình kệ hàng",
+        "transfer_title": "Điều chuyển hàng",
+        "tab": {
+            "stock": "Tồn kho",
+            "history": "Lịch sử"
+        },
+        "label": {
+            "target_loc": "Chuyển đến Kho / Vị trí nào?",
+            "qty": "Số lượng chuyển"
+        },
+        "placeholder": {
+            "search_loc": "Tìm vị trí đích (Gõ mã kệ...)"
+        },
+        "msg": {
+            "load_error": "Lỗi tải dữ liệu tồn kho",
+            "select_target": "Vui lòng chọn vị trí đến",
+            "transfer_success": "Điều chuyển thành công!",
+            "transfer_error": "Lỗi chuyển kho",
+            "delete_error": "Không thể xóa (có thể đang chứa hàng)",
+            "no_config": "Chưa có cấu hình kệ hàng",
+            "sim_inbound": "Đã nhập {{qty}} sản phẩm vào kệ {{code}} (Mô phỏng)",
+            "sim_outbound": "Đã xuất {{qty}} sản phẩm (Mô phỏng)"
+        },
+        "modal": {
+            "delete_title": "Xóa vị trí này?",
+            "delete_confirm": "Hành động này không thể hoàn tác."
+        }
+    },
+    "inventory_report": {
+        "title": "Báo Cáo Tồn Kho",
+        "selected_count": "Đã chọn",
+        "placeholder": {
+            "search": "🔍 Tìm tên SP, SKU...",
+            "select_warehouse": "Chọn Kho hàng"
+        },
+        "stats": {
+            "products": "Tổng sản phẩm",
+            "items": "Tổng mặt hàng",
+            "low_stock": "Cảnh báo hết hàng",
+            "warehouses": "Kho hàng"
+        },
+        "label": {
+            "all_warehouses": "Tất cả kho",
+            "auto_search_hint": "* Hệ thống tự động tìm kiếm sau khi bạn ngừng gõ"
+        },
+        "col": {
+            "stt": "STT",
+            "sku": "Mã SKU",
+            "product_name": "Tên Sản Phẩm",
+            "warehouse": "Kho Hàng",
+            "location": "Vị Trí (Kệ)",
+            "unit": "Đơn Vị",
+            "quantity": "Số Lượng Tồn",
+            "zone": "Khu",
+            "distribution": "Phân Bố",
+            "action": "Hành Động"
+        },
+        "msg": {
+            "no_data": "Không có dữ liệu để xuất!",
+            "export_success": "Xuất Excel thành công!"
+        },
+        "btn_export": "Xuất Excel"
+    },
+    "product": {
+        "title": "Quản Lý Sản Phẩm",
+        "placeholder": {
+            "search": "Tìm tên, SKU...",
+            "name": "Ví dụ: iPhone 15 Pro Max",
+            "sku": "IP-15-PRO",
+            "price": "0",
+            "select_cat": "Chọn loại"
+        },
+        "btn": {
+            "download_template": "Tải mẫu",
+            "import": "Import",
+            "add_new": "Thêm mới",
+            "print_label": "In Tem Nhãn"
+        },
+        "label": {
+            "name": "Tên sản phẩm",
+            "sku": "Mã SKU",
+            "category": "Danh mục",
+            "price": "Giá bán",
+            "unit": "Đơn vị tính",
+            "image": "Hình ảnh sản phẩm",
+            "stock_init": "Số lượng tồn kho ban đầu",
+            "min_stock": "Cảnh báo khi số lượng dưới",
+            "upload_btn": "Tải ảnh"
+        },
+        "msg": {
+            "req_name": "Vui lòng nhập tên sản phẩm",
+            "req_sku": "Nhập mã SKU",
+            "req_cat": "Chọn danh mục",
+            "req_price": "Nhập giá bán",
+            "req_unit": "Chọn đơn vị tính",
+            "req_stock": "Nhập số lượng tồn",
+            "upload_success": "Tải ảnh lên thành công!",
+            "upload_error": "Lỗi tải ảnh!",
+            "delete_success": "Đã xóa thành công!",
+            "delete_error": "Xóa thất bại!",
+            "update_success": "Cập nhật thành công!",
+            "create_success": "Thêm mới thành công!",
+            "error": "Có lỗi xảy ra!",
+            "import_processing": "Đang xử lý...",
+            "import_success": "Import thành công!",
+            "import_error": "Import thất bại!"
+        },
+        "qr": {
+            "title": "Mã QR Sản Phẩm",
+            "hint": "Quét mã để nhập/xuất"
+        },
+        "modal": {
+            "create_title": "Thêm Sản Phẩm Mới",
+            "edit_title": "Cập Nhật Sản Phẩm",
+            "btn_create": "Tạo Mới",
+            "btn_save": "Lưu Thay Đổi",
+            "cancel": "Hủy bỏ"
+        },
+        "table": {
+            "qr_popover_title": "Mã QR Sản Phẩm",
+            "qr_scan_hint": "Quét để Nhập/Xuất",
+            "print_label": "In Tem Nhãn",
+            "action_edit": "Sửa",
+            "action_delete": "Xóa",
+            "confirm_delete": "Xóa sản phẩm này?",
+            "print_template_title": "TEM SẢN PHẨM",
+            "print_template_store": "KHO HÀNG PRO",
+            "print_date": "Ngày in"
+        },
+        "col": {
+            "name": "Tên sản phẩm",
+            "sku": "Mã SKU",
+            "price": "Giá bán",
+            "cost": "Giá vốn",
+            "category": "Danh mục",
+            "unit": "Đơn vị",
+            "action": "Thao tác"
+        }
+    },
+    "transaction": {
+        "title": "Quản Lý Nhập / Xuất",
+        "subtitle": "Theo dõi lịch sử nhập xuất kho hàng hóa",
+        "placeholder": {
+            "date_range": [
+                "Từ ngày",
+                "Đến ngày"
+            ]
+        },
+        "btn": {
+            "create": "Tạo Phiếu",
+            "export_excel": "Xuất Excel",
+            "detail": "Chi tiết",
+            "download": "Tải Xuống",
+            "cancel": "Hủy"
+        },
+        "col": {
+            "code": "Mã Phiếu",
+            "type": "Loại phiếu",
+            "date": "Ngày tạo",
+            "note": "Ghi chú",
+            "total": "Tổng tiền",
+            "action": "Hành động"
+        },
+        "type": {
+            "import": "NHẬP",
+            "export": "XUẤT"
+        },
+        "msg": {
+            "create_success": "Tạo phiếu thành công!",
+            "create_error": "Tạo phiếu thất bại",
+            "export_loading": "Đang tạo file Excel...",
+            "export_success": "Tải về thành công!",
+            "export_error": "Lỗi xuất file: ",
+            "notification_title": "Thông báo kho"
+        },
+        "modal": {
+            "create_title": "Tạo Phiếu Mới",
+            "detail_title": "Chi Tiết Phiếu",
+            "export_title": "Xuất Dữ Liệu"
+        },
+        "export": {
+            "scope": "Phạm vi dữ liệu",
+            "all": "Tất cả dữ liệu",
+            "selected": "Đã chọn ({{count}} dòng)",
+            "date_range": "Khoảng thời gian",
+            "format": "Định dạng xuất ra",
+            "type_excel": "File Tổng Hợp (.xlsx)",
+            "type_zip": "File Nén (.zip)",
+            "hint_excel": "* File Tổng hợp: 1 file Excel duy nhất.",
+            "hint_zip": "* File Zip: Nhiều file Excel tách lẻ từng phiếu."
+        },
+        "detail_modal": {
+            "title_import": "Chi Tiết Phiếu Nhập Kho",
+            "title_export": "Chi Tiết Phiếu Xuất Kho",
+            "creator": "Người tạo",
+            "time": "Thời gian",
+            "type": "Loại giao dịch",
+            "warehouse": "Kho hàng",
+            "note": "Ghi chú",
+            "items_list": "Danh sách hàng hóa chi tiết",
+            "total": "TỔNG CỘNG",
+            "type_import_label": "🟢 NHẬP HÀNG VÀO KHO",
+            "type_export_label": "🔴 XUẤT HÀNG ĐI BÁN",
+            "product_deleted": "Sản phẩm đã xóa",
+            "unknown_user": "Không xác định",
+            "unit": "ĐVT",
+            "qty": "SL",
+            "price": "Đơn giá",
+            "amount": "Thành tiền",
+            "print_btn": "In Phiếu"
+        }
+    },
+    "transaction_modal": {
+        "title_import": "Nhập Kho (WMS Pro)",
+        "title_export": "Xuất Kho (WMS Pro)",
+        "label": {
+            "type": "Loại phiếu",
+            "warehouse": "Kho hàng",
+            "partner_import": "Nhà Cung Cấp",
+            "partner_export": "Khách Hàng",
+            "product": "Sản phẩm",
+            "location": "Vị trí",
+            "qty": "SL",
+            "price": "Giá",
+            "note": "Ghi chú phiếu",
+            "paid": "Thanh toán ngay / Đặt cọc",
+            "total": "Tổng tiền phiếu",
+            "debt": "Tính vào công nợ",
+            "paid_full": "Đã thanh toán đủ"
+        },
+        "placeholder": {
+            "select_wh": "Chọn Kho",
+            "select_product": "Chọn sản phẩm",
+            "select_loc": "📍 Chọn kệ",
+            "select_loc_warn": "⚠️ Chọn SP trước",
+            "note": "Nhập ghi chú..."
+        },
+        "btn": {
+            "scan_qr": "QR",
+            "scan_ocr": "OCR",
+            "add_to_cart": "Thêm vào phiếu",
+            "save": "Lưu Phiếu"
+        },
+        "msg": {
+            "wh_changed": "Đã đổi kho, giỏ hàng đã được làm mới!",
+            "no_stock": "Sản phẩm này hiện không có hàng trong kho này!",
+            "scanning": "Đang tra cứu...",
+            "scan_found": "Đã tìm thấy: {{name}}",
+            "scan_not_found": "Không tìm thấy sản phẩm mã: {{code}}",
+            "select_wh_first": "Vui lòng chọn Kho hàng trước!",
+            "invalid_product": "Sản phẩm không hợp lệ",
+            "stock_limit": "Quá số lượng tồn! Kệ này chỉ còn {{qty}} sản phẩm.",
+            "empty_cart": "Vui lòng thêm ít nhất 1 sản phẩm!",
+            "check_info": "Kiểm tra lại thông tin!",
+            "ocr_done": "Đã quét xong. Vui lòng chọn Vị trí cho từng sản phẩm!",
+            "paid_error": "Không thể trả quá tổng tiền!"
+        },
+        "col": {
+            "product": "Sản phẩm",
+            "location": "Vị trí",
+            "qty": "SL",
+            "price": "Đơn giá",
+            "total": "Thành tiền"
+        },
+        "hint": {
+            "select_wh_warn": "* Chọn Kho trước khi nhập hàng",
+            "available_at": "Có tại: "
+        },
+        "type": {
+            "import": "🟢 Nhập",
+            "export": "🔴 Xuất"
+        }
+    },
+    "partner": {
+        "title": "Quản Lý Đối Tác",
+        "subtitle": "Danh sách Khách hàng và Nhà cung cấp",
+        "btn_add": "Thêm Đối Tác",
+        "btn_refresh": "Làm mới",
+        "table": {
+            "name": "Tên đối tác",
+            "type": "Loại",
+            "contact": "Liên hệ",
+            "address": "Địa chỉ",
+            "action": "Hành động"
+        },
+        "type": {
+            "customer": "KHÁCH HÀNG",
+            "supplier": "NHÀ CUNG CẤP"
+        },
+        "modal": {
+            "title_add": "Thêm Đối Tác Mới",
+            "title_edit": "Cập Nhật Thông Tin",
+            "label_name": "Tên đối tác / Doanh nghiệp",
+            "label_type": "Phân loại",
+            "label_phone": "Số điện thoại",
+            "label_email": "Email liên hệ",
+            "label_addr": "Địa chỉ",
+            "placeholder_name": "Ví dụ: Công ty ABC, Anh Nam...",
+            "placeholder_phone": "09xxxxxxx",
+            "placeholder_email": "email@example.com",
+            "placeholder_addr": "Nhập địa chỉ chi tiết...",
+            "btn_save": "Lưu Thay Đổi",
+            "btn_create": "Tạo Đối Tác"
+        },
+        "msg": {
+            "update_success": "Cập nhật thành công!",
+            "create_success": "Thêm mới thành công!",
+            "delete_success": "Đã xóa đối tác!",
+            "error": "Có lỗi xảy ra!",
+            "delete_failed": "Xóa thất bại",
+            "req_name": "Vui lòng nhập tên đối tác",
+            "invalid_phone": "SĐT không hợp lệ",
+            "invalid_email": "Email không hợp lệ"
+        },
+        "confirm_delete": {
+            "title": "Bạn chắc chắn muốn xóa?",
+            "desc": "Hành động này không thể hoàn tác",
+            "ok": "Xóa",
+            "cancel": "Hủy"
+        }
+    },
+    "order": {
+        "title": "Quản Lý Đơn Hàng",
+        "subtitle": "Theo dõi và xử lý đơn hàng bán ra",
+        "table": {
+            "code": "Mã Đơn",
+            "date": "Ngày tạo",
+            "customer": "Khách hàng / Ghi chú",
+            "total": "Tổng tiền",
+            "status": "Trạng thái",
+            "action": "Thao tác"
+        },
+        "status": {
+            "pending": "MỚI TẠO",
+            "shipping": "ĐANG GIAO",
+            "completed": "HOÀN THÀNH",
+            "cancelled": "ĐÃ HỦY"
+        },
+        "btn": {
+            "ship": "Giao hàng",
+            "complete": "Hoàn tất",
+            "cancel": "Hủy",
+            "detail": "Chi tiết"
+        },
+        "msg": {
+            "load_success": "Đã tải danh sách đơn hàng",
+            "load_error": "Lỗi tải dữ liệu",
+            "update_success": "Cập nhật trạng thái thành công!",
+            "update_error": "Lỗi cập nhật!",
+            "empty": "Chưa có đơn hàng nào"
+        },
+        "confirm_cancel": {
+            "title": "Bạn chắc chắn muốn hủy đơn này?",
+            "desc": "Hành động này không thể hoàn tác.",
+            "ok": "Đồng ý hủy",
+            "cancel": "Không"
+        },
+        "customer_default": "Khách lẻ"
+    },
+    "debt": {
+        "title": "Quản Lý Công Nợ",
+        "subtitle": "Theo dõi nợ phải thu và nợ phải trả",
+        "table": {
+            "partner": "Đối tác",
+            "type": "Loại",
+            "debt_amount": "Đang nợ",
+            "action": "Hành động"
+        },
+        "btn": {
+            "collect": "Thu Nợ",
+            "pay": "Trả Nợ",
+            "confirm_collect": "Xác Nhận Thu Tiền",
+            "confirm_pay": "Xác Nhận Chi Tiền"
+        },
+        "modal": {
+            "title_collect": "💵 Thu Tiền Từ:",
+            "title_pay": "💸 Chi Tiền Cho:",
+            "current_debt": "Tổng nợ hiện tại",
+            "label_amount": "Số tiền giao dịch",
+            "label_note": "Ghi chú giao dịch",
+            "placeholder_amount": "Nhập số tiền...",
+            "placeholder_note": "Ví dụ: Chuyển khoản qua VCB..."
+        },
+        "msg": {
+            "load_success": "Đã tải danh sách công nợ",
+            "load_error": "Lỗi tải dữ liệu",
+            "payment_success": "Thanh toán thành công!",
+            "payment_error": "Lỗi thanh toán: ",
+            "req_amount": "Vui lòng nhập số tiền",
+            "amount_exceed": "Số tiền trả không được vượt quá số nợ!"
+        }
+    },
+    "audit_log": {
+        "title": "Nhật Ký Hệ Thống",
+        "subtitle": "Theo dõi mọi thay đổi dữ liệu",
+        "table": {
+            "time": "Thời gian",
+            "user": "Người dùng",
+            "action": "Hành động",
+            "entity": "Đối tượng",
+            "record_id": "ID Bản ghi"
+        },
+        "action_type": {
+            "create": "THÊM MỚI",
+            "update": "CẬP NHẬT",
+            "delete": "XÓA BỎ"
+        },
+        "detail": {
+            "old_val": "Dữ liệu cũ",
+            "new_val": "Dữ liệu mới"
+        },
+        "msg": {
+            "refresh_success": "Đã làm mới nhật ký",
+            "load_error": "Lỗi tải nhật ký: "
+        }
+    },
+    "settings": {
+        "title": "Quản Lý Nhân Viên",
+        "subtitle": "Quản lý tài khoản và phân quyền truy cập",
+        "dev_tools": "Developer Tools (Chỉ dùng khi Test)",
+        "seed_products": "Bơm 500 Sản phẩm giả",
+        "seed_transactions": "Bơm 500 Giao dịch giả",
+        "warning_seed": "* Cảnh báo: Chỉ bấm nút này khi muốn test hiệu năng hoặc lấp đầy Dashboard.",
+        "table": {
+            "name": "Tên nhân viên",
+            "role": "Vai trò",
+            "email": "Email",
+            "alert": "Nhận thông báo?",
+            "action": "Hành động"
+        },
+        "modal": {
+            "title_add": "Thêm Nhân Viên Mới",
+            "title_edit": "Cập Nhật Nhân Viên",
+            "username": "Tài khoản đăng nhập",
+            "password": "Mật khẩu",
+            "password_new": "Mật khẩu mới (Để trống nếu không đổi)",
+            "fullname": "Họ và tên",
+            "email_alert": "Email (Nhận cảnh báo)",
+            "role": "Vai trò",
+            "config": "Cấu hình",
+            "receive_mail": "Nhận mail",
+            "no_receive": "Không nhận",
+            "btn_save": "Lưu Thay Đổi",
+            "btn_create": "Tạo Tài Khoản"
+        },
+        "role": {
+            "admin": "Quản trị viên (Admin)",
+            "staff": "Nhân viên (Staff)"
+        },
+        "msg": {
+            "load_error": "Lỗi tải danh sách nhân viên: ",
+            "update_status_success": "Đã cập nhật trạng thái!",
+            "update_status_error": "Lỗi cập nhật: ",
+            "update_success": "Cập nhật thành công!",
+            "create_success": "Thêm nhân viên thành công!",
+            "delete_success": "Đã xóa nhân viên!",
+            "delete_error": "Xóa thất bại!",
+            "seed_loading": "Đang khởi tạo dữ liệu giả...",
+            "seed_success": "Đã bơm dữ liệu thành công!",
+            "seed_error": "Lỗi seeding!",
+            "error": "Có lỗi xảy ra!"
+        },
+        "confirm_delete": {
+            "title": "Xóa nhân viên này?",
+            "desc": "Hành động này không thể hoàn tác"
+        }
+    },
+    "scan": {
+        "title": "Quét Mã QR",
+        "error_qr": "Lỗi QR",
+        "error_qr_desc": "Không tìm thấy mã QR.",
+        "back_home": "Về trang chủ",
+        "not_found": "Không tìm thấy",
+        "not_found_desc": "Không tìm thấy dữ liệu cho mã: {{code}}",
+        "back": "Quay lại",
+        "exit": "Thoát",
+        "zone": "Khu vực",
+        "shelf": "Kệ",
+        "level": "Tầng",
+        "products": "Sản phẩm",
+        "total_stock": "Tổng tồn",
+        "status": "Trạng thái",
+        "status_ok": "Có hàng",
+        "status_empty": "Trống",
+        "action_import": "Nhập Hàng",
+        "action_export": "Xuất Hàng",
+        "action_transfer": "Chuyển Kho",
+        "feature_dev": "Tính năng đang phát triển",
+        "list_title": "Danh sách hàng hóa",
+        "list_empty": "Vị trí này đang trống",
+        "qty": "SL",
+        "modal_import_title": "NHẬP HÀNG VÀO VỊ TRÍ",
+        "modal_export_title": "XUẤT HÀNG KHỎI VỊ TRÍ",
+        "select_product": "Chọn Sản Phẩm",
+        "placeholder_product": "Tìm kiếm theo tên hoặc SKU...",
+        "quantity": "Số lượng",
+        "placeholder_quantity": "Nhập số lượng...",
+        "btn_confirm": "Xác nhận",
+        "btn_cancel": "Hủy",
+        "success_import": "Nhập hàng thành công!",
+        "success_export": "Xuất hàng thành công!",
+        "detail_title": "Chi tiết sản phẩm",
+        "detail_unit": "Đơn vị tính",
+        "detail_lot": "Lô SX",
+        "detail_qty_at_loc": "Số lượng tại kệ",
+        "btn_close": "Đóng"
+    },
+    "scanner": {
+        "title": "Quét Mã Sản Phẩm",
+        "loading_camera": "Đang khởi động Camera...",
+        "hint": "Di chuyển camera đến mã QR hoặc Mã vạch trên sản phẩm",
+        "cancel": "Hủy Bỏ",
+        "error_not_found": "Không tìm thấy vùng quét camera",
+        "permission_denied": "Vui lòng cấp quyền truy cập Camera"
+    },
+    "ocr": {
+        "title": "Scan Hóa Đơn (AI OCR)",
+        "desc": "Tải lên ảnh chụp hóa đơn. AI sẽ tự động nhận diện **Tên sản phẩm**, **Số lượng** và **Đơn giá**.",
+        "drag_text": "Nhấp hoặc Kéo ảnh vào đây",
+        "drag_hint": "Hỗ trợ ảnh JPG, PNG rõ nét",
+        "status": {
+            "init": "Đang khởi động AI Vision...",
+            "reading": "Đang đọc văn bản... {{percent}}%",
+            "loading_lib": "Đang tải bộ thư viện OCR...",
+            "analyzing": "Đang phân tích dữ liệu..."
+        },
+        "msg": {
+            "empty_product": "Danh sách sản phẩm trong kho đang trống!",
+            "file_type_error": "Vui lòng chỉ chọn file ảnh!",
+            "success": "Thành công! Đã quét được {{count}} sản phẩm.",
+            "not_found": "Không tìm thấy sản phẩm. Đảm bảo tên SP khớp với kho.",
+            "error": "Lỗi xử lý ảnh! Vui lòng thử lại."
+        },
+        "offline_note": "Quá trình xử lý diễn ra offline trên trình duyệt."
+    },
+    "chat": {
+        "title": "KÊNH CHAT",
+        "close": "Đóng Chat",
+        "select_group": "Chọn nhóm chat",
+        "input_placeholder": "Nhập tin nhắn...",
+        "group_placeholder": "Chọn nhóm trước...",
+        "empty_group": "Chưa tham gia nhóm nào",
+        "empty_message": "Hãy chọn một nhóm để bắt đầu chat",
+        "anonymous": "Ẩn danh",
+        "drawer_title": "Danh sách nhóm",
+        "general_channel": "Sảnh Chung",
+        "warehouse_a": "Kho A",
+        "warehouse_b": "Kho B",
+        "warehouse_c": "Kho C",
+        "management": "Ban Quản Lý",
+        "guest": "Khách"
+    },
+    "common": {
+        "logout": "Đăng xuất",
+        "light_mode": "Chế độ Sáng",
+        "dark_mode": "Chế độ Tối",
+        "loading": "Đang tải...",
+        "import": "Nhập kho",
+        "export": "Xuất kho",
+        "no_note": "Không có ghi chú",
+        "notification": "Thông báo hệ thống",
+        "start_date": "Từ ngày",
+        "end_date": "Đến ngày",
+        "7days": "7 Ngày",
+        "month": "Tháng",
+        "year": "Năm",
+        "deleted": "Đã xóa thành công",
+        "error": "Lỗi",
+        "total_rows": "Tổng {{count}} dòng",
+        "all": "Tất cả",
+        "action": "Hành động"
+    },
+    "col": {
+        "code": "Mã Vị Trí",
+        "zone": "Khu Vực",
+        "shelf": "Kệ",
+        "level": "Tầng",
+        "status": "Trạng thái"
+    },
+    "btn": {
+        "add_warehouse": "Thêm Kho Mới",
+        "config_shelf": "Cấu hình Kệ",
+        "save": "Lưu",
+        "print": "In Mã",
+        "refresh": "Làm mới",
+        "finish_create": "Hoàn Tất Tạo Kho",
+        "save_location": "Lưu Vị Trí",
+        "generate": "Sinh Mã Ngay",
+        "outbound": "Xuất",
+        "inbound": "Nhập",
+        "scan_inbound": "Quét & Nhập",
+        "print_qr": "In QR",
+        "delete": "Xóa",
+        "cancel": "Hủy",
+        "confirm_transfer": "Xác nhận",
+        "close": "Đóng",
+        "delete_location": "Xóa vị trí",
+        "edit": "Sửa"
+    },
+    "msg": {
+        "occupied": "Đầy",
+        "empty": "Trống",
+        "scan_qr": "Quét mã QR",
+        "empty_slot": "Không có hàng",
+        "no_address": "Chưa cập nhật địa chỉ"
+    },
+    "modal": {
+        "config_title": "Cấu hình Hệ thống Giá Kệ",
+        "create_wh_title": "Tạo Kho Hàng Mới",
+        "qr_detail": "Chi tiết vị trí"
+    },
+    "label": {
+        "wh_name": "Tên Kho",
+        "manager": "Quản lý",
+        "address": "Địa chỉ"
+    },
+    "empty_data": "Chưa có dữ liệu"
+}

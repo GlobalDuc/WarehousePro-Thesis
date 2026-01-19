@@ -1,0 +1,759 @@
+{
+    "app": {
+        "title": "Warehouse Pro",
+        "group": {
+            "management": "MANAGEMENT",
+            "partners": "PARTNERS",
+            "system": "SYSTEM"
+        },
+        "sidebar": {
+            "dashboard": "Dashboard",
+            "report": "Analytics",
+            "warehouse": "Warehouse & Location",
+            "inventory_report": "Inventory Report",
+            "products": "Products",
+            "transactions": "Transactions",
+            "partners": "Suppliers",
+            "orders": "Orders",
+            "debts": "Debts",
+            "audit_logs": "Audit Logs",
+            "settings": "Settings"
+        }
+    },
+    "dashboard": {
+        "title": "System Dashboard",
+        "stat": {
+            "inventory_value": "Total Inventory Value",
+            "inventory_desc": "Current capital value",
+            "revenue": "Monthly Revenue",
+            "vs_last_month": "vs last month",
+            "products": "Total Products",
+            "products_desc": "Items in business",
+            "low_stock": "Low Stock Alert",
+            "low_stock_desc": "Need restock asap"
+        },
+        "table": {
+            "value": "Stock Value",
+            "ratio": "Ratio"
+        },
+        "top_products_title": "Top 5 Highest Value Products",
+        "recent_activities": {
+            "title": "Recent Activities"
+        }
+    },
+    "login": {
+        "title": "Login",
+        "subtitle": "Smart AI Warehouse Management",
+        "username": "Username",
+        "password": "Password",
+        "btn_login": "Sign In",
+        "qr_tab": "Scan QR",
+        "pass_tab": "Password",
+        "scan_text": "Scan QR code for quick login"
+    },
+    "reports": {
+        "title": "Reports & Analytics",
+        "subtitle": "Business Performance Tracking",
+        "actions": {
+            "export": "Export Excel",
+            "filter": "Filter Data"
+        },
+        "tabs": {
+            "overview": "Overview",
+            "revenue": "Revenue",
+            "inventory": "Inventory",
+            "import_export": "Import / Export"
+        },
+        "table": {
+            "date": "Date",
+            "category": "Category",
+            "product": "Product Name",
+            "total_sold": "Quantity Sold",
+            "revenue": "Revenue",
+            "profit": "Profit"
+        },
+        "charts": {
+            "top_selling": "Top 5 Best Selling Products",
+            "revenue_trend": "Revenue Trend",
+            "category_pie": "Category Distribution"
+        },
+        "chart": {
+            "cost": "Import Cost",
+            "revenue": "Sales Revenue"
+        },
+        "detail_title": "Business Performance Detail"
+    },
+    "ai": {
+        "title": "Demand Forecast (AI)",
+        "subtitle": "Using Machine Learning algorithms to predict next month's demand.",
+        "btn_train": "Train AI Model",
+        "train_success": "Training successful!",
+        "train_error": "Training error: ",
+        "stock": "Current Stock",
+        "sold_month": "Sold This Month",
+        "forecast_next": "AI Forecast Next Month",
+        "suggestion": "AI Suggestion",
+        "advice_import": "Restock Needed",
+        "advice_ok": "Sufficient Stock"
+    },
+    "warehouse": {
+        "title": "Warehouse & Location Management",
+        "tabs": {
+            "manual": "Manual Add",
+            "auto": "Auto Generate"
+        },
+        "alert": {
+            "auto_gen_title": "Auto-generation Feature",
+            "auto_gen_desc": "System will generate codes by rule: [Zone]-[Shelf]-[Level]."
+        },
+        "label": {
+            "shelf_range": "Shelf Range",
+            "level_range": "Level Range",
+            "from": "From",
+            "to": "To",
+            "province": "Province / City",
+            "district": "District",
+            "ward": "Ward",
+            "street": "Street Name, No."
+        },
+        "msg": {
+            "create_success": "Warehouse created successfully",
+            "create_error": "Error creating warehouse",
+            "add_location_success": "Location added successfully",
+            "add_location_error": "Error adding location",
+            "generate_error": "Error generating locations"
+        },
+        "tooltip": {
+            "view_qr": "Click to view QR"
+        },
+        "modal": {
+            "qr_detail": "Location Details"
+        }
+    },
+    "loc_map": {
+        "title_zone": "ZONE",
+        "title_shelf": "SHELF",
+        "hub_title": "LOCATION HUB",
+        "print_note": "Scan to manage inventory",
+        "empty_config": "No shelf configuration found",
+        "transfer_title": "Stock Transfer",
+        "tab": {
+            "stock": "Inventory",
+            "history": "History"
+        },
+        "label": {
+            "target_loc": "Transfer to which Warehouse/Loc?",
+            "qty": "Transfer Quantity"
+        },
+        "placeholder": {
+            "search_loc": "Search destination (Type code...)"
+        },
+        "msg": {
+            "load_error": "Error loading inventory data",
+            "select_target": "Please select a target location",
+            "transfer_success": "Transfer successful!",
+            "transfer_error": "Transfer failed",
+            "delete_error": "Cannot delete (Location might contain items)",
+            "no_config": "No rack configuration available",
+            "sim_inbound": "Inbound {{qty}} items to {{code}} (Simulated)",
+            "sim_outbound": "Outbound {{qty}} items (Simulated)"
+        },
+        "modal": {
+            "delete_title": "Delete this location?",
+            "delete_confirm": "This action cannot be undone."
+        }
+    },
+    "inventory_report": {
+        "title": "Inventory Report",
+        "selected_count": "Selected",
+        "placeholder": {
+            "search": "🔍 Search Product, SKU...",
+            "select_warehouse": "Select Warehouse"
+        },
+        "stats": {
+            "products": "Total products",
+            "items": "Total items",
+            "low_stock": "Low stock alert",
+            "warehouses": "Warehouses"
+        },
+        "label": {
+            "all_warehouses": "All Warehouses",
+            "auto_search_hint": "* System auto-searches after you stop typing"
+        },
+        "col": {
+            "stt": "No.",
+            "sku": "SKU",
+            "product_name": "Product Name",
+            "warehouse": "Warehouse",
+            "location": "Location (Shelf)",
+            "unit": "Unit",
+            "quantity": "Stock Qty",
+            "zone": "Zone",
+            "distribution": "Distribution",
+            "action": "Action"
+        },
+        "msg": {
+            "no_data": "No data to export!",
+            "export_success": "Export successfully!"
+        },
+        "btn_export": "Export Excel"
+    },
+    "product": {
+        "title": "Product Management",
+        "placeholder": {
+            "search": "Search Name, SKU...",
+            "name": "E.g. iPhone 15 Pro Max",
+            "sku": "IP-15-PRO",
+            "price": "0",
+            "select_cat": "Select Category"
+        },
+        "btn": {
+            "download_template": "Download Template",
+            "import": "Import",
+            "add_new": "Add New",
+            "print_label": "Print Label"
+        },
+        "label": {
+            "name": "Product Name",
+            "sku": "SKU Code",
+            "category": "Category",
+            "price": "Selling Price",
+            "unit": "Unit",
+            "image": "Product Image",
+            "stock_init": "Initial Stock Quantity",
+            "min_stock": "Low Stock Warning Level",
+            "upload_btn": "Upload"
+        },
+        "msg": {
+            "req_name": "Please enter product name",
+            "req_sku": "Enter SKU",
+            "req_cat": "Select category",
+            "req_price": "Enter selling price",
+            "req_unit": "Select unit",
+            "req_stock": "Enter stock quantity",
+            "upload_success": "Image uploaded successfully!",
+            "upload_error": "Image upload error!",
+            "delete_success": "Deleted successfully!",
+            "delete_error": "Delete failed!",
+            "update_success": "Updated successfully!",
+            "create_success": "Created successfully!",
+            "error": "An error occurred!",
+            "import_processing": "Processing...",
+            "import_success": "Import successful!",
+            "import_error": "Import failed!"
+        },
+        "modal": {
+            "create_title": "Add New Product",
+            "edit_title": "Update Product",
+            "btn_create": "Create New",
+            "btn_save": "Save Changes",
+            "cancel": "Cancel"
+        },
+        "table": {
+            "qr_popover_title": "Product QR Code",
+            "qr_scan_hint": "Scan to Import/Export",
+            "print_label": "Print Label",
+            "action_edit": "Edit",
+            "action_delete": "Delete",
+            "confirm_delete": "Delete this product?",
+            "print_template_title": "PRODUCT LABEL",
+            "print_template_store": "WAREHOUSE PRO",
+            "print_date": "Print Date"
+        },
+        "qr": {
+            "title": "Product QR Code",
+            "hint": "Scan to import/export"
+        },
+        "col": {
+            "name": "Product Name",
+            "sku": "SKU",
+            "price": "Selling Price",
+            "cost": "Cost Price",
+            "category": "Category",
+            "unit": "Unit",
+            "action": "Action"
+        }
+    },
+    "transaction": {
+        "title": "Transaction Management",
+        "subtitle": "Track warehouse import/export history",
+        "placeholder": {
+            "date_range": [
+                "Start Date",
+                "End Date"
+            ]
+        },
+        "btn": {
+            "create": "Create Transaction",
+            "export_excel": "Export Excel",
+            "detail": "Detail",
+            "download": "Download",
+            "cancel": "Cancel"
+        },
+        "col": {
+            "code": "Transaction ID",
+            "type": "Type",
+            "date": "Date Created",
+            "note": "Note",
+            "total": "Total Amount",
+            "action": "Action"
+        },
+        "type": {
+            "import": "IMPORT",
+            "export": "EXPORT"
+        },
+        "msg": {
+            "create_success": "Transaction created successfully!",
+            "create_error": "Create failed",
+            "export_loading": "Generating Excel file...",
+            "export_success": "Download successful!",
+            "export_error": "Export error: ",
+            "notification_title": "Warehouse Notification"
+        },
+        "modal": {
+            "create_title": "New Transaction",
+            "detail_title": "Transaction Detail",
+            "export_title": "Export Data"
+        },
+        "export": {
+            "scope": "Data Scope",
+            "all": "All Data",
+            "selected": "Selected ({{count}} rows)",
+            "date_range": "Time Range",
+            "format": "Export Format",
+            "type_excel": "Summary File (.xlsx)",
+            "type_zip": "Compressed File (.zip)",
+            "hint_excel": "* Summary File: Single Excel file.",
+            "hint_zip": "* Zip File: Multiple Excel files per transaction."
+        },
+        "detail_modal": {
+            "title_import": "Import Transaction Detail",
+            "title_export": "Export Transaction Detail",
+            "creator": "Created By",
+            "time": "Time",
+            "type": "Transaction Type",
+            "warehouse": "Warehouse",
+            "note": "Note",
+            "items_list": "Item Details List",
+            "total": "TOTAL",
+            "type_import_label": "🟢 INBOUND STOCK",
+            "type_export_label": "🔴 OUTBOUND STOCK",
+            "product_deleted": "Product Deleted",
+            "unknown_user": "Unknown User",
+            "unit": "Unit",
+            "qty": "Qty",
+            "price": "Unit Price",
+            "amount": "Amount",
+            "print_btn": "Print Slip"
+        }
+    },
+    "transaction_modal": {
+        "title_import": "Inbound Stock (WMS Pro)",
+        "title_export": "Outbound Stock (WMS Pro)",
+        "label": {
+            "type": "Type",
+            "warehouse": "Warehouse",
+            "partner_import": "Supplier",
+            "partner_export": "Customer",
+            "product": "Product",
+            "location": "Location",
+            "qty": "Qty",
+            "price": "Price",
+            "note": "Note",
+            "paid": "Paid Amount / Deposit",
+            "total": "Total Amount",
+            "debt": "Added to Debt",
+            "paid_full": "Fully Paid"
+        },
+        "placeholder": {
+            "select_wh": "Select Warehouse",
+            "select_product": "Select Product",
+            "select_loc": "📍 Select Shelf",
+            "select_loc_warn": "⚠️ Select Product First",
+            "note": "Enter note..."
+        },
+        "btn": {
+            "scan_qr": "QR",
+            "scan_ocr": "OCR",
+            "add_to_cart": "Add to Cart",
+            "save": "Save Transaction"
+        },
+        "msg": {
+            "wh_changed": "Warehouse changed, cart cleared!",
+            "no_stock": "Product out of stock in this warehouse!",
+            "scanning": "Searching...",
+            "scan_found": "Found: {{name}}",
+            "scan_not_found": "Product not found: {{code}}",
+            "select_wh_first": "Please select Warehouse first!",
+            "invalid_product": "Invalid Product",
+            "stock_limit": "Exceeds stock! Only {{qty}} left.",
+            "empty_cart": "Cart is empty!",
+            "check_info": "Please check input data!",
+            "ocr_done": "Scan complete. Please assign location for items!",
+            "paid_error": "Cannot pay more than total amount!"
+        },
+        "col": {
+            "product": "Product",
+            "location": "Location",
+            "qty": "Qty",
+            "price": "Price",
+            "total": "Amount"
+        },
+        "hint": {
+            "select_wh_warn": "* Select Warehouse to start",
+            "available_at": "Available at: "
+        },
+        "type": {
+            "import": "🟢 Import",
+            "export": "🔴 Export"
+        }
+    },
+    "partner": {
+        "title": "Partner Management",
+        "subtitle": "List of Customers and Suppliers",
+        "btn_add": "Add Partner",
+        "btn_refresh": "Refresh",
+        "table": {
+            "name": "Partner Name",
+            "type": "Type",
+            "contact": "Contact",
+            "address": "Address",
+            "action": "Action"
+        },
+        "type": {
+            "customer": "CUSTOMER",
+            "supplier": "SUPPLIER"
+        },
+        "modal": {
+            "title_add": "Add New Partner",
+            "title_edit": "Update Information",
+            "label_name": "Partner / Business Name",
+            "label_type": "Classification",
+            "label_phone": "Phone Number",
+            "label_email": "Email Contact",
+            "label_addr": "Address",
+            "placeholder_name": "E.g. ABC Company, Mr. John...",
+            "placeholder_phone": "+1 234...",
+            "placeholder_email": "email@example.com",
+            "placeholder_addr": "Enter detailed address...",
+            "btn_save": "Save Changes",
+            "btn_create": "Create Partner"
+        },
+        "msg": {
+            "update_success": "Updated successfully!",
+            "create_success": "Created successfully!",
+            "delete_success": "Partner deleted!",
+            "error": "An error occurred!",
+            "delete_failed": "Delete failed",
+            "req_name": "Please enter partner name",
+            "invalid_phone": "Invalid phone number",
+            "invalid_email": "Invalid email"
+        },
+        "confirm_delete": {
+            "title": "Are you sure to delete?",
+            "desc": "This action cannot be undone",
+            "ok": "Delete",
+            "cancel": "Cancel"
+        }
+    },
+    "order": {
+        "title": "Order Management",
+        "subtitle": "Track and process sales orders",
+        "table": {
+            "code": "Order ID",
+            "date": "Created Date",
+            "customer": "Customer / Note",
+            "total": "Total Amount",
+            "status": "Status",
+            "action": "Action"
+        },
+        "status": {
+            "pending": "PENDING",
+            "shipping": "SHIPPING",
+            "completed": "COMPLETED",
+            "cancelled": "CANCELLED"
+        },
+        "btn": {
+            "ship": "Ship Order",
+            "complete": "Complete",
+            "cancel": "Cancel",
+            "detail": "Detail"
+        },
+        "msg": {
+            "load_success": "Order list loaded",
+            "load_error": "Load error",
+            "update_success": "Status updated successfully!",
+            "update_error": "Update failed!",
+            "empty": "No orders found"
+        },
+        "confirm_cancel": {
+            "title": "Are you sure to cancel?",
+            "desc": "This action cannot be undone.",
+            "ok": "Confirm Cancel",
+            "cancel": "No"
+        },
+        "customer_default": "Guest Customer"
+    },
+    "scanner": {
+        "title": "Scan Product Code",
+        "loading_camera": "Starting Camera...",
+        "hint": "Point camera at QR Code or Barcode on the product",
+        "cancel": "Cancel",
+        "error_not_found": "Scanner element not found",
+        "permission_denied": "Please allow Camera access"
+    },
+    "debt": {
+        "title": "Debt Management",
+        "subtitle": "Track receivables and payables",
+        "table": {
+            "partner": "Partner",
+            "type": "Type",
+            "debt_amount": "Debt Amount",
+            "action": "Action"
+        },
+        "btn": {
+            "collect": "Collect",
+            "pay": "Pay Debt",
+            "confirm_collect": "Confirm Receipt",
+            "confirm_pay": "Confirm Payment"
+        },
+        "modal": {
+            "title_collect": "💵 Collect Money From:",
+            "title_pay": "💸 Pay Money To:",
+            "current_debt": "Current Debt Balance",
+            "label_amount": "Transaction Amount",
+            "label_note": "Transaction Note",
+            "placeholder_amount": "Enter amount...",
+            "placeholder_note": "E.g. Bank transfer via VCB..."
+        },
+        "msg": {
+            "load_success": "Debt list loaded",
+            "load_error": "Load error",
+            "payment_success": "Payment successful!",
+            "payment_error": "Payment error: ",
+            "req_amount": "Please enter amount",
+            "amount_exceed": "Payment amount cannot exceed debt!"
+        }
+    },
+    "audit_log": {
+        "title": "System Audit Log",
+        "subtitle": "Track all data changes",
+        "table": {
+            "time": "Time",
+            "user": "User",
+            "action": "Action",
+            "entity": "Entity",
+            "record_id": "Record ID"
+        },
+        "action_type": {
+            "create": "CREATE",
+            "update": "UPDATE",
+            "delete": "DELETE"
+        },
+        "detail": {
+            "old_val": "Old Value",
+            "new_val": "New Value"
+        },
+        "msg": {
+            "refresh_success": "Audit log refreshed",
+            "load_error": "Load error: "
+        }
+    },
+    "settings": {
+        "title": "Staff Management",
+        "subtitle": "Manage accounts and access permissions",
+        "dev_tools": "Developer Tools (For Testing Only)",
+        "seed_products": "Seed 500 Mock Products",
+        "seed_transactions": "Seed 500 Mock Transactions",
+        "warning_seed": "* Warning: Only click this to test performance or fill Dashboard.",
+        "table": {
+            "name": "Staff Name",
+            "role": "Role",
+            "email": "Email",
+            "alert": "Receive Alerts?",
+            "action": "Action"
+        },
+        "modal": {
+            "title_add": "Add New Staff",
+            "title_edit": "Update Staff",
+            "username": "Username",
+            "password": "Password",
+            "password_new": "New Password (Leave blank to keep)",
+            "fullname": "Full Name",
+            "email_alert": "Email (For Alerts)",
+            "role": "Role",
+            "config": "Config",
+            "receive_mail": "Yes",
+            "no_receive": "No",
+            "btn_save": "Save Changes",
+            "btn_create": "Create Account"
+        },
+        "role": {
+            "admin": "Administrator (Admin)",
+            "staff": "Staff Member (Staff)"
+        },
+        "msg": {
+            "load_error": "Error loading staff list: ",
+            "update_status_success": "Status updated!",
+            "update_status_error": "Update error: ",
+            "update_success": "Updated successfully!",
+            "create_success": "Staff created successfully!",
+            "delete_success": "Staff deleted!",
+            "delete_error": "Delete failed!",
+            "seed_loading": "Seeding mock data...",
+            "seed_success": "Seeding successful!",
+            "seed_error": "Seeding error!",
+            "error": "An error occurred!"
+        },
+        "confirm_delete": {
+            "title": "Delete this staff?",
+            "desc": "This action cannot be undone"
+        }
+    },
+    "scan": {
+        "title": "QR Scan",
+        "error_qr": "QR Error",
+        "error_qr_desc": "QR code not found.",
+        "back_home": "Home",
+        "not_found": "Not Found",
+        "not_found_desc": "No data found for code: {{code}}",
+        "back": "Back",
+        "exit": "Exit",
+        "zone": "Zone",
+        "shelf": "Shelf",
+        "level": "Level",
+        "products": "Products",
+        "total_stock": "Total Stock",
+        "status": "Status",
+        "status_ok": "In Stock",
+        "status_empty": "Empty",
+        "action_import": "Import",
+        "action_export": "Export",
+        "action_transfer": "Transfer",
+        "feature_dev": "Feature under development",
+        "list_title": "Inventory List",
+        "list_empty": "This location is empty",
+        "qty": "Qty",
+        "modal_import_title": "IMPORT TO LOCATION",
+        "modal_export_title": "EXPORT FROM LOCATION",
+        "select_product": "Select Product",
+        "placeholder_product": "Search by name or SKU...",
+        "quantity": "Quantity",
+        "placeholder_quantity": "Enter quantity...",
+        "btn_confirm": "Confirm",
+        "btn_cancel": "Cancel",
+        "success_import": "Import successful!",
+        "success_export": "Export successful!",
+        "detail_title": "Product Detail",
+        "detail_unit": "Unit",
+        "detail_lot": "Batch/Lot",
+        "detail_qty_at_loc": "Qty at location",
+        "btn_close": "Close"
+    },
+    "ocr": {
+        "title": "Scan Invoice (AI OCR)",
+        "desc": "Upload invoice image. AI will automatically detect **Product Name**, **Quantity**, and **Unit Price**.",
+        "drag_text": "Click or Drag image here",
+        "drag_hint": "Supports clear JPG, PNG images",
+        "status": {
+            "init": "Starting AI Vision...",
+            "reading": "Reading text... {{percent}}%",
+            "loading_lib": "Loading OCR library...",
+            "analyzing": "Analyzing data..."
+        },
+        "msg": {
+            "empty_product": "Product list is empty!",
+            "file_type_error": "Please select image file only!",
+            "success": "Success! Scanned {{count}} products.",
+            "not_found": "No products found. Ensure names match warehouse data.",
+            "error": "Image processing error! Please try again."
+        },
+        "offline_note": "Processing happens offline in your browser."
+    },
+    "chat": {
+        "title": "CHAT CHANNELS",
+        "close": "Close Chat",
+        "select_group": "Select a group",
+        "input_placeholder": "Type a message...",
+        "group_placeholder": "Select a group first...",
+        "empty_group": "No groups joined",
+        "empty_message": "Select a group to start chatting",
+        "anonymous": "Anonymous",
+        "drawer_title": "Group List",
+        "general_channel": "General Lobby",
+        "warehouse_a": "Warehouse A",
+        "warehouse_b": "Warehouse B",
+        "warehouse_c": "Warehouse C",
+        "management": "Management Board",
+        "guest": "Guest"
+    },
+    "common": {
+        "logout": "Logout",
+        "light_mode": "Light Mode",
+        "dark_mode": "Dark Mode",
+        "loading": "Loading...",
+        "import": "Import",
+        "export": "Export",
+        "no_note": "No note",
+        "notification": "System Notification",
+        "start_date": "Start Date",
+        "end_date": "End Date",
+        "7days": "7 Days",
+        "month": "Month",
+        "year": "Year",
+        "deleted": "Deleted successfully",
+        "error": "Error",
+        "total_rows": "Total {{count}} rows",
+        "no_data": "No data",
+        "all": "All",
+        "action": "Action"
+    },
+    "col": {
+        "code": "Location Code",
+        "zone": "Zone",
+        "shelf": "Shelf",
+        "level": "Level",
+        "status": "Status"
+    },
+    "btn": {
+        "add_warehouse": "Add Warehouse",
+        "config_shelf": "Configure Rack",
+        "save": "Save",
+        "print": "Print",
+        "delete": "Delete",
+        "close": "Close",
+        "refresh": "Refresh",
+        "finish_create": "Complete Creation",
+        "save_location": "Save Location",
+        "generate": "Generate Now",
+        "print_qr": "Print QR",
+        "delete_location": "Delete Location",
+        "transfer": "Transfer",
+        "confirm_transfer": "Confirm Transfer",
+        "cancel": "Cancel",
+        "outbound": "Outbound",
+        "inbound": "Inbound",
+        "scan_inbound": "Scan & Inbound",
+        "edit": "Edit"
+    },
+    "msg": {
+        "occupied": "Occupied",
+        "empty": "Empty",
+        "scan_qr": "Scan QR",
+        "empty_slot": "Empty Slot",
+        "no_address": "No address updated"
+    },
+    "modal": {
+        "config_title": "Rack System Configuration",
+        "create_wh_title": "Create Warehouse",
+        "qr_detail": "Location Details"
+    },
+    "label": {
+        "wh_name": "Warehouse Name",
+        "manager": "Manager",
+        "address": "Address",
+        "products": "Products",
+        "total_stock": "Total Stock"
+    },
+    "empty_data": "No Data"
+}
